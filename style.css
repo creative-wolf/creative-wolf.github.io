@@ -1,0 +1,86 @@
+body {
+  background-color: black;
+  font-family: Sans-Serif;
+  color: white;
+}
+img {
+  display: block;
+  margin: 0 auto;
+}
+.reason{
+  padding: 16px;
+  border: 1px solid gray;
+  margin: 16px;
+  border-radius: 16px;
+}
+.home {
+  padding: 16px;
+  border: 1px solid gray;
+  margin: 16px;
+  border-radius: 16px;
+}
+
+nav a{
+  display: inline-block;
+  background-color: lightblue;
+  padding: 10px;
+  border: 1px solid black;
+  margin: 5px;
+  border-radius: 9px;
+  box-shadow: 0 9px lightblue;
+  text-decoration: none;
+}
+nav a:active {
+  transform: translateY(6px);
+  box-shadow: 0 3px 0 black;
+}
+
+#wolf-info {
+  padding: 9px;
+  margin: 9px;
+  border: 2px solid white;
+  border-radius: 16px;
+}
+
+#misunderstand {
+  padding: 12px;
+  margin: 12px;
+  border: 2px solid white;
+  border-radius: 16px;
+}
+
+.wolf-link {
+  padding: 9px;
+  margin: 12px;
+  border: 2px solid white;
+  border-radius: 16px;
+}
+
+.wolf-link {
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+
+.faq {
+  padding: 14px;
+  margin: 14px;
+  border: 3px solid white;
+  border-radius: 16px;
+}
+
+.survey {
+  padding: 14px;
+  margin: 14px;
+  border: 3px solid white;
+  border-radius: 16px;
+}
+
+button {
+  background-color: lightyellow;
+  border-radius: 13px;
+}
+
+nav a {
+  display: inline-block;
+  width: auto;
+}
